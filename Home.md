@@ -32,7 +32,6 @@
 - Necromancer
 - Chronomancer
 - Earth Shaper
-
 - Brimstoner
 - Chemist
 
